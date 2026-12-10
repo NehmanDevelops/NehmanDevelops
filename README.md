@@ -9,7 +9,7 @@ I build fintech projects that help people solve real problems and deliver real s
 
 <h2><img src="assets/experience-star2.png" alt="Experience" height="44" /></h2>
 
-**Kensington Corporate**: Associate, Solutions Management · Aug 2026 – Present<br/>
+**Kensington Corporate**: Automations Analyst · Aug 2026 – Present<br/>
 Reconcile 300+ contracted hotel rates daily in Python and build reports and Power BI dashboards for 6 departments.
 
 **Kensington Corporate**: Workflow & Automation Intern · Mar 2026 – Aug 2026<br/>
